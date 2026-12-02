@@ -1,0 +1,246 @@
+{
+  "graph": {
+    "tracks": [
+      {
+        "cue": "opening",
+        "start": 0.118592,
+        "starts": 1,
+        "transitions": 1,
+        "paused": false,
+        "muted": false,
+        "errors": [],
+        "voices": [
+          {
+            "cue": "opening",
+            "time": 1.420635,
+            "paused": false,
+            "targetGain": 0.68,
+            "retiring": false,
+            "started": true
+          }
+        ]
+      },
+      {
+        "cue": "park",
+        "start": 5.508707,
+        "starts": 2,
+        "transitions": 2,
+        "paused": false,
+        "muted": false,
+        "errors": [],
+        "voices": [
+          {
+            "cue": "opening",
+            "time": 2.818669,
+            "paused": false,
+            "targetGain": 0,
+            "retiring": true,
+            "started": true
+          },
+          {
+            "cue": "park",
+            "time": 6.81677,
+            "paused": false,
+            "targetGain": 0.68,
+            "retiring": false,
+            "started": true
+          }
+        ]
+      },
+      {
+        "cue": "city",
+        "start": 11.020317,
+        "starts": 3,
+        "transitions": 3,
+        "paused": false,
+        "muted": false,
+        "errors": [],
+        "voices": [
+          {
+            "cue": "park",
+            "time": 8.179002,
+            "paused": false,
+            "targetGain": 0,
+            "retiring": true,
+            "started": true
+          },
+          {
+            "cue": "city",
+            "time": 12.320635,
+            "paused": false,
+            "targetGain": 0.64,
+            "retiring": false,
+            "started": true
+          }
+        ]
+      },
+      {
+        "cue": "descent",
+        "start": 100.417415,
+        "starts": 4,
+        "transitions": 4,
+        "paused": false,
+        "muted": false,
+        "errors": [],
+        "voices": [
+          {
+            "cue": "city",
+            "time": 13.709039,
+            "paused": false,
+            "targetGain": 0,
+            "retiring": true,
+            "started": true
+          },
+          {
+            "cue": "descent",
+            "time": 101.727459,
+            "paused": false,
+            "targetGain": 0.5,
+            "retiring": false,
+            "started": true
+          }
+        ]
+      },
+      {
+        "cue": "recycling",
+        "start": 3.308707,
+        "starts": 5,
+        "transitions": 5,
+        "paused": false,
+        "muted": false,
+        "errors": [],
+        "voices": [
+          {
+            "cue": "descent",
+            "time": 103.08771,
+            "paused": false,
+            "targetGain": 0,
+            "retiring": true,
+            "started": true
+          },
+          {
+            "cue": "recycling",
+            "time": 4.609025,
+            "paused": false,
+            "targetGain": 0.67,
+            "retiring": false,
+            "started": true
+          }
+        ]
+      },
+      {
+        "cue": "reunion",
+        "start": 0.01161,
+        "starts": 6,
+        "transitions": 6,
+        "paused": false,
+        "muted": false,
+        "errors": [],
+        "voices": [
+          {
+            "cue": "recycling",
+            "time": 5.948473,
+            "paused": false,
+            "targetGain": 0,
+            "retiring": true,
+            "started": true
+          },
+          {
+            "cue": "reunion",
+            "time": 1.319144,
+            "paused": false,
+            "targetGain": 0.57,
+            "retiring": false,
+            "started": true
+          }
+        ]
+      }
+    ],
+    "stable": {
+      "starts": 6,
+      "after": 6,
+      "instances": 2
+    },
+    "duck": 0.23939999999999997,
+    "nonZeroOutputRms": 0.013643890462490984,
+    "pauseResume": true,
+    "cleanup": {
+      "voices": 0,
+      "cue": null,
+      "shots": 0,
+      "errors": []
+    },
+    "errors": []
+  },
+  "loopTransitions": {
+    "results": [
+      {
+        "cue": "opening",
+        "time": 3.731927,
+        "loopStart": 3.7,
+        "voices": 2,
+        "event": {
+          "type": "loop",
+          "at": 0.22058956916099773,
+          "cue": "opening",
+          "offset": 3.7
+        },
+        "errors": []
+      },
+      {
+        "cue": "park",
+        "time": 18.140635,
+        "loopStart": 18.1,
+        "voices": 2,
+        "event": {
+          "type": "loop",
+          "at": 0.4005442176870748,
+          "cue": "park",
+          "offset": 18.1
+        },
+        "errors": []
+      },
+      {
+        "cue": "city",
+        "time": 11.010431,
+        "loopStart": 11,
+        "voices": 2,
+        "event": {
+          "type": "loop",
+          "at": 0.5804988662131519,
+          "cue": "city",
+          "offset": 11
+        },
+        "errors": []
+      },
+      {
+        "cue": "recycling",
+        "time": 6.820317,
+        "loopStart": 6.8,
+        "voices": 2,
+        "event": {
+          "type": "loop",
+          "at": 0.7923809523809524,
+          "cue": "recycling",
+          "offset": 6.8
+        },
+        "errors": []
+      },
+      {
+        "cue": "reunion",
+        "time": 10.908707,
+        "loopStart": 10.9,
+        "voices": 2,
+        "event": {
+          "type": "loop",
+          "at": 39.111111111111114,
+          "cue": "reunion",
+          "offset": 10.9
+        },
+        "errors": []
+      }
+    ],
+    "errors": []
+  },
+  "scope": "Actual Chromium playback/output, not subjective listening. Full-track run recorded separately."
+}

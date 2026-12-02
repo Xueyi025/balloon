@@ -1,0 +1,89 @@
+{
+  "title": "BALLOON — A Paper-Crafted Journey",
+  "version": "5.4.0",
+  "sourceCommit": "0575735dcb7aadf793ba96869ff80dc73a25fc74",
+  "entry": "index.html",
+  "externalRuntimeDependencies": [],
+  "assets": [
+    {
+      "path": "README-RELEASE.txt",
+      "bytes": 1408,
+      "sha256": "659194a365c87201082e5b430b115c1bb9f4a945bc3d67b716f3f5e852ac116a"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 1282,
+      "sha256": "1cc6a67abae2a1c83cf2eff399e69c44c73ad5721fc9a9adc510620a9c8eb3b3"
+    },
+    {
+      "path": "assets/index-B38rEyXC.css",
+      "bytes": 25927,
+      "sha256": "52e29f5328a8f2c65ab10b8377ed87294f01cd4010f341e22c9b4fb71d3937fa"
+    },
+    {
+      "path": "assets/index-OS9h0pIZ.js",
+      "bytes": 267556,
+      "sha256": "4e99bbd2f519117186c968b791441a3d9216f25e3df49b56b06a6e647665312e"
+    },
+    {
+      "path": "assets/three-Cl4J4M5-.js",
+      "bytes": 526783,
+      "sha256": "d9f68f1e1b6dd852dfb39b1e50322bed43f79f7097c7688630cf80017d185195"
+    },
+    {
+      "path": "audio/music/01-pulse-of-the-tale.mp3",
+      "bytes": 1920983,
+      "sha256": "c6ac43c8da965e543142751adf610d2233345487ee3621ba91403394068b6b13"
+    },
+    {
+      "path": "audio/music/02-tender-steps.mp3",
+      "bytes": 1871246,
+      "sha256": "477f3d08a579a5e35855ba82bbafbd44d82e4d14160eb3ee08590e46e1bd505d"
+    },
+    {
+      "path": "audio/music/03-folding-the-future.mp3",
+      "bytes": 2445940,
+      "sha256": "6f1f63c5d0eb4314407b277d77233c87cdd0ddc287d53b55f5a30aa0841e18c7"
+    },
+    {
+      "path": "audio/music/04-balloon-descent.mp3",
+      "bytes": 2290877,
+      "sha256": "ec596de7c1d0d04947a5ebe485e4afed9321093ce307f1a8ec2b682f18714774"
+    },
+    {
+      "path": "audio/music/05-breezy-piano-flutter.mp3",
+      "bytes": 2359004,
+      "sha256": "cc3cc6dce95d2796219e27c42ddc58fb2f92b6f63692a781f1aaf99ef4bb5d20"
+    },
+    {
+      "path": "audio/music/06-buant-loop.mp3",
+      "bytes": 1244725,
+      "sha256": "414590af89da88ce228ad6c2e1cbf12eff10c9bdc9f82e04675db3ca5129e0bb"
+    },
+    {
+      "path": "audio/music/mix-verification.json",
+      "bytes": 5454,
+      "sha256": "2431264db37c05cf93d55731197ee1f7ac32fc75cc69d7a77ee1a05dbbe14e19"
+    },
+    {
+      "path": "audio/music/playback-verification.json",
+      "bytes": 2678,
+      "sha256": "e178b983923ed2e93c8d4340475a5cd89ec11c7491734fdb36263d4a995bdecc"
+    },
+    {
+      "path": "audio/music/source-manifest.json",
+      "bytes": 10399,
+      "sha256": "132a7fb617519c40c63ec4380963b03fa6dcefe5187c9de0d8f1cf30d652a325"
+    },
+    {
+      "path": "balloon.svg",
+      "bytes": 308,
+      "sha256": "3514a167e37e104ae7d14850caf2920de163746e3d8e37b377bfe1262c0a288a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 957,
+      "sha256": "2059f24af47f358ebde2030bd40d3b8dbd3a7e6e817303ca4671248768cce517"
+    }
+  ]
+}
