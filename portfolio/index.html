@@ -16,7 +16,7 @@
     main {
       max-width: 960px;
       margin-inline: auto;
-      padding: clamp(24px, 3vw, 32px) clamp(16px, 4vw, 32px) 40px;
+      padding: clamp(24px, 3vw, 32px) clamp(16px, 4vw, 32px) 24px;
     }
     h1 {
       margin: 0;
@@ -33,9 +33,26 @@
       object-fit: contain;
       background: #302923;
     }
-    section { margin-top: 24px; }
-    h2 { margin: 0 0 4px; font-size: 1rem; }
-    section p { margin: 0; }
+    .video-frame { position: relative; }
+    .park-decoration {
+      display: none;
+      position: absolute;
+      bottom: 12px;
+      height: auto;
+      pointer-events: none;
+      user-select: none;
+    }
+    @media (min-width: 1280px) {
+      .park-decoration { display: block; }
+      .park-tree {
+        right: calc(100% + 24px);
+        width: clamp(104px, calc((100vw - 960px) / 2 - 80px), 150px);
+      }
+      .park-bench {
+        left: calc(100% + 24px);
+        width: clamp(120px, calc((100vw - 960px) / 2 - 64px), 180px);
+      }
+    }
     .media-status { margin: 8px 0 0; font-size: 0.875rem; }
   </style>
 </head>
@@ -46,14 +63,14 @@
       <p class="byline">A game by Xueyi Feng</p>
     </header>
     <p class="intro">When a balloon slips out of a child’s hand, what does the world look like from the other end of the string?</p>
-    <video controls playsinline preload="metadata" poster="./poster.jpg" width="1920" height="1080" aria-label="Balloon gameplay">
-      Your browser does not support HTML video.
-    </video>
+    <div class="video-frame">
+      <video controls playsinline preload="metadata" poster="./poster.jpg" width="1920" height="1080" aria-label="Balloon gameplay">
+        Your browser does not support HTML video.
+      </video>
+      <img class="park-decoration park-tree" src="./paper-tree.png" alt="" aria-hidden="true" width="1024" height="1536" loading="lazy" decoding="async">
+      <img class="park-decoration park-bench" src="./paper-bench-flowers.png" alt="" aria-hidden="true" width="1536" height="1024" loading="lazy" decoding="async">
+    </div>
     <p class="media-status" role="status" hidden>Gameplay video is currently unavailable.</p>
-    <section aria-labelledby="role">
-      <h2 id="role">My role</h2>
-      <p>I designed the story and levels for Balloon. I used OpenAI Codex to turn those designs into game code.</p>
-    </section>
   </main>
   <script>
     const video = document.querySelector("video");
