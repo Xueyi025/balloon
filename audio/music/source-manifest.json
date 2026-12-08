@@ -1,0 +1,538 @@
+{
+  "source": "Six WAV uploads supplied by the project owner; no replacement music",
+  "webEncoding": "MP3, 128 kbit/s stereo, 44.1 kHz, complete tracks",
+  "tracks": [
+    {
+      "file": "Pulse of the Tale.wav",
+      "webFile": "01-pulse-of-the-tale.mp3",
+      "duration": 120.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "pcmBits": 16,
+      "sha256": "4d39b42c1b125b60df218e677172acb1dbce40129f7d087548a8b44bdd470e01",
+      "peakDbFS": -3.29,
+      "rmsDbFS": -18.77,
+      "activeRange": [
+        0.1,
+        119.4
+      ],
+      "lowEnergyBoundaryCandidates": [
+        {
+          "time": 3.7,
+          "db": -27.8
+        },
+        {
+          "time": 9.3,
+          "db": -21.2
+        },
+        {
+          "time": 34.7,
+          "db": -22.6
+        },
+        {
+          "time": 55.5,
+          "db": -23.0
+        },
+        {
+          "time": 61.3,
+          "db": -28.1
+        },
+        {
+          "time": 67.6,
+          "db": -23.4
+        },
+        {
+          "time": 73.5,
+          "db": -20.9
+        },
+        {
+          "time": 77.5,
+          "db": -20.8
+        },
+        {
+          "time": 81.7,
+          "db": -24.4
+        },
+        {
+          "time": 92.7,
+          "db": -36.6
+        },
+        {
+          "time": 96.8,
+          "db": -26.4
+        },
+        {
+          "time": 107.5,
+          "db": -30.1
+        },
+        {
+          "time": 111.7,
+          "db": -23.7
+        }
+      ],
+      "analysis": "Every PCM frame decoded; energy analysis is not subjective listening."
+    },
+    {
+      "file": "Tender Steps.wav",
+      "webFile": "02-tender-steps.mp3",
+      "duration": 116.88,
+      "sampleRate": 48000,
+      "channels": 2,
+      "pcmBits": 16,
+      "sha256": "64ba04a181cde16ab400b465daaf0049c092bbcfcd0a277b91a2747db4bf179a",
+      "peakDbFS": -3.07,
+      "rmsDbFS": -18.92,
+      "activeRange": [
+        0.0,
+        115.8
+      ],
+      "lowEnergyBoundaryCandidates": [
+        {
+          "time": 5.5,
+          "db": -24.5
+        },
+        {
+          "time": 10.1,
+          "db": -22.7
+        },
+        {
+          "time": 13.5,
+          "db": -33.0
+        },
+        {
+          "time": 18.1,
+          "db": -41.7
+        },
+        {
+          "time": 22.7,
+          "db": -24.9
+        },
+        {
+          "time": 27.4,
+          "db": -31.7
+        },
+        {
+          "time": 30.9,
+          "db": -42.1
+        },
+        {
+          "time": 50.4,
+          "db": -48.4
+        },
+        {
+          "time": 59.7,
+          "db": -33.6
+        },
+        {
+          "time": 77.2,
+          "db": -38.5
+        },
+        {
+          "time": 96.6,
+          "db": -46.3
+        },
+        {
+          "time": 100.8,
+          "db": -25.4
+        },
+        {
+          "time": 104.7,
+          "db": -29.3
+        },
+        {
+          "time": 109.6,
+          "db": -22.9
+        }
+      ],
+      "analysis": "Every PCM frame decoded; energy analysis is not subjective listening."
+    },
+    {
+      "file": "Folding the Future.wav",
+      "webFile": "03-folding-the-future.mp3",
+      "duration": 152.8,
+      "sampleRate": 48000,
+      "channels": 2,
+      "pcmBits": 16,
+      "sha256": "77199efd43a8d33ca55ef3ed13047164677ec43626309b8a43745a43acdf6c4c",
+      "peakDbFS": -3.33,
+      "rmsDbFS": -18.4,
+      "activeRange": [
+        0.1,
+        151.7
+      ],
+      "lowEnergyBoundaryCandidates": [
+        {
+          "time": 6.7,
+          "db": -22.1
+        },
+        {
+          "time": 11.0,
+          "db": -27.0
+        },
+        {
+          "time": 17.3,
+          "db": -24.4
+        },
+        {
+          "time": 21.0,
+          "db": -24.2
+        },
+        {
+          "time": 30.5,
+          "db": -17.4
+        },
+        {
+          "time": 35.6,
+          "db": -23.5
+        },
+        {
+          "time": 41.9,
+          "db": -21.7
+        },
+        {
+          "time": 46.8,
+          "db": -20.9
+        },
+        {
+          "time": 50.3,
+          "db": -23.2
+        },
+        {
+          "time": 53.4,
+          "db": -21.0
+        },
+        {
+          "time": 64.2,
+          "db": -37.2
+        },
+        {
+          "time": 69.3,
+          "db": -20.1
+        },
+        {
+          "time": 74.0,
+          "db": -20.5
+        },
+        {
+          "time": 79.3,
+          "db": -18.6
+        },
+        {
+          "time": 90.8,
+          "db": -21.9
+        },
+        {
+          "time": 94.6,
+          "db": -18.0
+        },
+        {
+          "time": 105.8,
+          "db": -23.3
+        },
+        {
+          "time": 109.6,
+          "db": -22.9
+        },
+        {
+          "time": 119.4,
+          "db": -20.7
+        },
+        {
+          "time": 123.0,
+          "db": -23.6
+        },
+        {
+          "time": 141.8,
+          "db": -21.8
+        },
+        {
+          "time": 146.5,
+          "db": -18.9
+        }
+      ],
+      "analysis": "Every PCM frame decoded; energy analysis is not subjective listening."
+    },
+    {
+      "file": "气球降临.wav",
+      "webFile": "04-balloon-descent.mp3",
+      "duration": 143.12,
+      "sampleRate": 48000,
+      "channels": 2,
+      "pcmBits": 16,
+      "sha256": "376f56a492e5326be394b4937af4c17dced4ec3ffd4086f7fceefdca3d4fb0fc",
+      "peakDbFS": -3.45,
+      "rmsDbFS": -18.99,
+      "activeRange": [
+        0.0,
+        141.2
+      ],
+      "lowEnergyBoundaryCandidates": [
+        {
+          "time": 4.6,
+          "db": -26.2
+        },
+        {
+          "time": 14.4,
+          "db": -26.4
+        },
+        {
+          "time": 18.9,
+          "db": -27.0
+        },
+        {
+          "time": 32.1,
+          "db": -25.1
+        },
+        {
+          "time": 45.1,
+          "db": -21.7
+        },
+        {
+          "time": 48.4,
+          "db": -25.0
+        },
+        {
+          "time": 70.8,
+          "db": -25.8
+        },
+        {
+          "time": 76.4,
+          "db": -25.3
+        },
+        {
+          "time": 84.1,
+          "db": -22.0
+        },
+        {
+          "time": 91.5,
+          "db": -25.0
+        },
+        {
+          "time": 97.1,
+          "db": -23.2
+        },
+        {
+          "time": 100.4,
+          "db": -34.5
+        },
+        {
+          "time": 103.6,
+          "db": -29.7
+        },
+        {
+          "time": 106.7,
+          "db": -30.3
+        },
+        {
+          "time": 111.0,
+          "db": -26.1
+        },
+        {
+          "time": 115.9,
+          "db": -28.2
+        },
+        {
+          "time": 120.0,
+          "db": -23.5
+        },
+        {
+          "time": 124.2,
+          "db": -27.1
+        },
+        {
+          "time": 130.2,
+          "db": -30.8
+        },
+        {
+          "time": 133.7,
+          "db": -29.5
+        },
+        {
+          "time": 137.5,
+          "db": -40.5
+        }
+      ],
+      "analysis": "Every PCM frame decoded; energy analysis is not subjective listening."
+    },
+    {
+      "file": "Breezy Piano Flutter.wav",
+      "webFile": "05-breezy-piano-flutter.mp3",
+      "duration": 147.36,
+      "sampleRate": 48000,
+      "channels": 2,
+      "pcmBits": 16,
+      "sha256": "3a056cdc9cc74917a3278d36c0f54e159fca34a36fc5eec28d1b28eb822675ad",
+      "peakDbFS": -3.05,
+      "rmsDbFS": -18.99,
+      "activeRange": [
+        0.1,
+        146.6
+      ],
+      "lowEnergyBoundaryCandidates": [
+        {
+          "time": 3.3,
+          "db": -28.8
+        },
+        {
+          "time": 6.8,
+          "db": -28.1
+        },
+        {
+          "time": 17.7,
+          "db": -27.9
+        },
+        {
+          "time": 25.9,
+          "db": -29.1
+        },
+        {
+          "time": 29.7,
+          "db": -26.9
+        },
+        {
+          "time": 37.0,
+          "db": -28.1
+        },
+        {
+          "time": 40.6,
+          "db": -30.6
+        },
+        {
+          "time": 45.8,
+          "db": -27.9
+        },
+        {
+          "time": 55.0,
+          "db": -25.9
+        },
+        {
+          "time": 63.8,
+          "db": -25.8
+        },
+        {
+          "time": 73.2,
+          "db": -25.8
+        },
+        {
+          "time": 76.7,
+          "db": -23.7
+        },
+        {
+          "time": 79.8,
+          "db": -26.0
+        },
+        {
+          "time": 87.3,
+          "db": -24.1
+        },
+        {
+          "time": 91.1,
+          "db": -25.6
+        },
+        {
+          "time": 101.1,
+          "db": -25.5
+        },
+        {
+          "time": 104.6,
+          "db": -25.3
+        },
+        {
+          "time": 118.6,
+          "db": -25.8
+        },
+        {
+          "time": 123.8,
+          "db": -27.8
+        },
+        {
+          "time": 139.8,
+          "db": -28.3
+        },
+        {
+          "time": 143.6,
+          "db": -33.4
+        }
+      ],
+      "analysis": "Every PCM frame decoded; energy analysis is not subjective listening."
+    },
+    {
+      "file": "Buant Loop.wav",
+      "webFile": "06-buant-loop.mp3",
+      "duration": 77.72,
+      "sampleRate": 48000,
+      "channels": 2,
+      "pcmBits": 16,
+      "sha256": "ad46e38137a8883a1b3b4752a1e2dcf87fa11e3616cc69eee596021eb158c5da",
+      "peakDbFS": -2.71,
+      "rmsDbFS": -17.93,
+      "activeRange": [
+        0.0,
+        77.7
+      ],
+      "lowEnergyBoundaryCandidates": [
+        {
+          "time": 6.1,
+          "db": -17.6
+        },
+        {
+          "time": 10.9,
+          "db": -16.7
+        },
+        {
+          "time": 16.3,
+          "db": -18.3
+        },
+        {
+          "time": 21.4,
+          "db": -20.1
+        },
+        {
+          "time": 25.3,
+          "db": -19.0
+        },
+        {
+          "time": 29.8,
+          "db": -16.5
+        },
+        {
+          "time": 35.8,
+          "db": -17.8
+        },
+        {
+          "time": 39.7,
+          "db": -19.0
+        },
+        {
+          "time": 44.5,
+          "db": -19.5
+        },
+        {
+          "time": 48.1,
+          "db": -20.8
+        },
+        {
+          "time": 54.1,
+          "db": -16.8
+        },
+        {
+          "time": 58.9,
+          "db": -16.1
+        },
+        {
+          "time": 62.5,
+          "db": -19.5
+        },
+        {
+          "time": 68.5,
+          "db": -19.4
+        },
+        {
+          "time": 73.3,
+          "db": -18.5
+        }
+      ],
+      "analysis": "Every PCM frame decoded; energy analysis is not subjective listening."
+    }
+  ]
+}

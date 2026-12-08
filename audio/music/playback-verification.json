@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "track": "01-pulse-of-the-tale",
+      "duration": 120,
+      "currentTime": 120,
+      "playbackRate": 1,
+      "ended": true,
+      "wallSeconds": 122.12359999999998,
+      "maxRms": 0.24707957121082996,
+      "nonZeroChecks": 488,
+      "checks": 488
+    },
+    {
+      "track": "02-tender-steps",
+      "duration": 116.88,
+      "currentTime": 116.88,
+      "playbackRate": 1,
+      "ended": true,
+      "wallSeconds": 117.98509999999997,
+      "maxRms": 0.2360954269745203,
+      "nonZeroChecks": 471,
+      "checks": 471
+    },
+    {
+      "track": "03-folding-the-future",
+      "duration": 152.8,
+      "currentTime": 152.8,
+      "playbackRate": 1,
+      "ended": true,
+      "wallSeconds": 162.7,
+      "maxRms": 0.24171060614559906,
+      "nonZeroChecks": 650,
+      "checks": 650
+    },
+    {
+      "track": "04-balloon-descent",
+      "duration": 143.12,
+      "currentTime": 143.12,
+      "playbackRate": 1,
+      "ended": true,
+      "wallSeconds": 176.94980000000004,
+      "maxRms": 0.26263279052276245,
+      "nonZeroChecks": 707,
+      "checks": 707
+    },
+    {
+      "track": "05-breezy-piano-flutter",
+      "duration": 147.36,
+      "currentTime": 147.36,
+      "playbackRate": 1,
+      "ended": true,
+      "wallSeconds": 155.87290000000013,
+      "maxRms": 0.30237485778817863,
+      "nonZeroChecks": 623,
+      "checks": 623
+    },
+    {
+      "track": "06-buant-loop",
+      "duration": 77.72,
+      "currentTime": 77.72,
+      "playbackRate": 1,
+      "ended": true,
+      "wallSeconds": 78.75190000000013,
+      "maxRms": 0.22801768025238703,
+      "nonZeroChecks": 315,
+      "checks": 315
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "complete": true,
+  "mode": "Headless Chromium actual-time audio output; no subjective listening claimed",
+  "sourceDurationSeconds": 757.88,
+  "measuredWallSeconds": 814.3833000000002,
+  "consoleErrorClassification": {
+    "count": 2,
+    "resource": "/favicon.ico",
+    "result": "Two missing favicon requests from the minimal test page; static-server log confirms all six audio resources returned 200. The later graph/loop pages use a data favicon and recorded no errors."
+  },
+  "limits": [
+    "No subjective listening tool or human listening review.",
+    "Playback rate was 1, but concurrent software-render/audio load caused wall-time overruns; no frame-exact audio-visual synchronization guarantee.",
+    "This is full playback of complete MP3 derivatives; source WAVs were fully decoded separately."
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF8F3">
+  <title>Balloon | Xueyi Feng</title>
+  <style>
+    :root {
+      color: #302923;
+      background: #FAF8F3;
+      font-family: system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    body { margin: 0; }
+    main {
+      max-width: 960px;
+      margin-inline: auto;
+      padding: clamp(24px, 3vw, 32px) clamp(16px, 4vw, 32px) 40px;
+    }
+    h1 {
+      margin: 0;
+      font: 500 clamp(3rem, 6vw, 4rem)/1 Georgia, serif;
+      letter-spacing: -0.045em;
+    }
+    .byline { margin: 6px 0 0; font-size: 0.875rem; }
+    .intro { margin: 16px 0; }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: auto 16 / 9;
+      object-fit: contain;
+      background: #302923;
+    }
+    section { margin-top: 24px; }
+    h2 { margin: 0 0 4px; font-size: 1rem; }
+    section p { margin: 0; }
+    .media-status { margin: 8px 0 0; font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Balloon</h1>
+      <p class="byline">A game by Xueyi Feng</p>
+    </header>
+    <p class="intro">When a balloon slips out of a child’s hand, what does the world look like from the other end of the string?</p>
+    <video controls playsinline preload="metadata" poster="./poster.jpg" width="1920" height="1080" aria-label="Balloon gameplay">
+      Your browser does not support HTML video.
+    </video>
+    <p class="media-status" role="status" hidden>Gameplay video is currently unavailable.</p>
+    <section aria-labelledby="role">
+      <h2 id="role">My role</h2>
+      <p>I designed the story and levels for Balloon. I used OpenAI Codex to turn those designs into game code.</p>
+    </section>
+  </main>
+  <script>
+    const video = document.querySelector("video");
+    const status = document.querySelector(".media-status");
+    const showMediaError = () => { status.hidden = false; };
+    video.addEventListener("error", showMediaError);
+
+    async function prepareVideo() {
+      if (!("serviceWorker" in navigator)) throw new Error("Video streaming is unavailable.");
+      await navigator.serviceWorker.register("./media-worker.js", { scope: "./" });
+      await navigator.serviceWorker.ready;
+      const workerURL = new URL("./media-worker.js", location.href).href;
+      const isControlled = () => navigator.serviceWorker.controller?.scriptURL === workerURL;
+      if (!isControlled()) {
+        await new Promise(resolve => {
+          const onControllerChange = () => {
+            if (isControlled()) {
+              navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
+              resolve();
+            }
+          };
+          navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
+          onControllerChange();
+        });
+      }
+      video.src = "./balloon.mp4";
+    }
+    prepareVideo().catch(showMediaError);
+  </script>
+</body>
+</html>
